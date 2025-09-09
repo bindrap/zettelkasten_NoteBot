@@ -38,9 +38,9 @@ from collections import defaultdict
 
 # === Global Configs ===
 OLLAMA_PATH = r"C:\Users\bindrap\AppData\Local\Programs\Ollama\ollama.exe"
-DEFAULT_INPUT_FOLDER = Path(r"C:\Users\bindrap\Downloads\noteBot\Notes")
+DEFAULT_INPUT_FOLDER = Path(r"C:\Users\bindrap\Documents\zettelkasten_NoteBot\Notes")
 DEFAULT_OUTPUT_FOLDER = DEFAULT_INPUT_FOLDER / "Zettelkasten"
-MODEL_NAME = "qwen3:4b"
+MODEL_NAME = "gemma3:1b"           #"qwen3:4b"
 SIMILARITY_THRESHOLD = 0.60  # 60% similarity for linking
 MAX_TAGS_PER_NOTE = 5
 

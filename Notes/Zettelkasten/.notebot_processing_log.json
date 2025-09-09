@@ -1,0 +1,45 @@
+{
+  "C:\\Users\\bindrap\\Documents\\zettelkasten_NoteBot\\Notes\\agenda.txt": {
+    "file_path": "C:\\Users\\bindrap\\Documents\\zettelkasten_NoteBot\\Notes\\Zettelkasten\\Testing-And-Code-Review\\testing-and-code-review-001.md",
+    "topic": "Testing-And-Code-Review",
+    "note_id": "testing-and-code-review-001",
+    "tags": [
+      "#testing/code-review",
+      "#devops",
+      "#software-development",
+      "#testing"
+    ],
+    "processed_date": "2025-09-09T16:22:25.825579",
+    "last_modified": "2025-09-09T16:17:09.045990",
+    "content_hash": "9da8bf3241bfe67230fe952d3066cfd2",
+    "related_notes": []
+  },
+  "C:\\Users\\bindrap\\Documents\\zettelkasten_NoteBot\\Notes\\text_3.txt": {
+    "file_path": "C:\\Users\\bindrap\\Documents\\zettelkasten_NoteBot\\Notes\\Zettelkasten\\Fantasy\\fantasy-001.md",
+    "topic": "Fantasy",
+    "note_id": "fantasy-001",
+    "tags": [
+      "#fantasy/harry-potter",
+      "#novel/series",
+      "#magic/worldbuilding"
+    ],
+    "processed_date": "2025-09-09T16:23:06.158635",
+    "last_modified": "2025-08-28T15:24:43.513726",
+    "content_hash": "49315fe57fdac175c8701d56cdd3b04d",
+    "related_notes": []
+  },
+  "C:\\Users\\bindrap\\Documents\\zettelkasten_NoteBot\\Notes\\useCases.txt": {
+    "file_path": "C:\\Users\\bindrap\\Documents\\zettelkasten_NoteBot\\Notes\\Zettelkasten\\Usecases\\usecases-001.md",
+    "topic": "Usecases",
+    "note_id": "usecases-001",
+    "tags": [
+      "#ai/machine-learning/chatbot",
+      "#automation/processes",
+      "#customer-experience/support"
+    ],
+    "processed_date": "2025-09-09T16:24:33.568535",
+    "last_modified": "2025-08-29T12:57:01.068205",
+    "content_hash": "31d69390aa6d70163d6246f5a664fd53",
+    "related_notes": []
+  }
+}

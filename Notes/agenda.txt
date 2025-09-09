@@ -1,0 +1,26 @@
+Tasks
+
+TODAY}}}}
+Reports 4 Shivam / Amy --> timeline on this as bfsp as more right now 
+2 reports --> reach out to SHivam
+-- need more info about what folder trype tyhis is, (FL? Storm flooding)
+-- going nto need to figure out hoiw to get mywindsor data for application id 
+
+
+Testing in training req from Mel, can ping to see or paste own testing verification 
+
+Dev Ops(3)
+- Additonal info 
+-- Email template ?
+
+- Subsidy Payment 
+
+- Under Review 
+
+To review Jacques notes on code and fix --> only for Under Review --> DONE
+
+To code review Sue's code --> DONE
+
+Go through my code and ensure it is up to standards using Jacxques test script
+--> looking good
+----> test out script Jacxques made and see results on own and Sue's code --> Done
